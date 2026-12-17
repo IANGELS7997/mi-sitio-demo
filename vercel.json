@@ -2,7 +2,7 @@
   "crons": [
     {
       "path": "/api/cron/experience-email",
-      "schedule": "*/5 * * * *"
+      "schedule": "0 12 * * *"
     }
   ]
 }
