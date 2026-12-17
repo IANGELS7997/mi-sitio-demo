@@ -1,12 +1,12 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CircleHelp } from 'lucide-react';
 import { FaqList } from '@/components/faq-list';
 import { FAQ_CATEGORIES, faqJsonLd } from '@/lib/faq';
 
 export const metadata: Metadata = {
-  title: 'Preguntas frecuentes | Las Vaqueras',
-  description: 'Pedidos, envío y pago de Las Vaqueras en Chihuahua.',
+  title: 'Preguntas frecuentes | Mi Negocio',
+  description: 'Pedidos, envío y pago de Mi Negocio en Chihuahua.',
 };
 
 export default function FaqPage() {
@@ -22,7 +22,7 @@ export default function FaqPage() {
         </div>
         <div>
           <h1 className="text-2xl font-bold text-white">Preguntas frecuentes</h1>
-          <p className="text-sm text-muted-foreground">Las Vaqueras · Pedidos en Chihuahua</p>
+          <p className="text-sm text-muted-foreground">Mi Negocio · Pedidos en Chihuahua</p>
         </div>
       </div>
 

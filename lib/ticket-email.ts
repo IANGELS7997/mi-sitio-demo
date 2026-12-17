@@ -1,4 +1,4 @@
-import { branchMailLine, orderBranchId } from '@/lib/branches';
+﻿import { branchMailLine, orderBranchId } from '@/lib/branches';
 import type { CartItem } from '@/types';
 import { billingMailButton, billingMailText } from '@/lib/billing-form';
 import { customerMailButtons, customerMailLinksText, customerOrderUrl, escMail, INSTALL_APP_REMINDER } from '@/lib/customer-mail';
@@ -49,7 +49,7 @@ function whenLine(row: TicketOrder) {
   return row.delivery_address ? `A domicilio · ${row.delivery_address}` : 'A domicilio';
 }
 
-export const PURCHASE_THANKS = 'Gracias por tu compra. En Las Vaqueras preparamos tu pedido con gusto.';
+export const PURCHASE_THANKS = 'Gracias por tu compra. En Mi Negocio preparamos tu pedido con gusto.';
 export { INSTALL_APP_REMINDER };
 
 export function buildTicketEmail(row: TicketOrder, guide?: LoyaltyMailGuide | null) {
@@ -96,7 +96,7 @@ export function buildTicketEmail(row: TicketOrder, guide?: LoyaltyMailGuide | nu
     .filter(Boolean)
     .join('\n');
   return {
-    subject: `Tu ticket · #${code} · Las Vaqueras`,
+    subject: `Tu ticket · #${code} · Mi Negocio`,
     html,
     text,
   };
@@ -115,7 +115,7 @@ export async function sendCustomerTicket(row: TicketOrder) {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [to],
       subject: message.subject,
       html: message.html,

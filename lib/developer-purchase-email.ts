@@ -1,11 +1,11 @@
-import type { CartItem } from '@/types';
+﻿import type { CartItem } from '@/types';
 import { branchById, orderBranchId } from '@/lib/branches';
 import { formatMXN } from '@/lib/pricing';
 import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 import type { DbOrderRow } from '@/lib/orders-map';
 
 const DEVELOPER_EMAIL = 'iangels7997@gmail.com';
-const STORE_EMAIL = 'servicio@lasvaqueras.com.mx';
+const STORE_EMAIL = 'servicio@minegocio.ejemplo';
 
 export type PurchaseNoticeRow = DbOrderRow & {
   delivery_provider?: string | null;
@@ -154,7 +154,7 @@ export async function sendDeveloperPurchaseNotice(row: PurchaseNoticeRow) {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [DEVELOPER_EMAIL, STORE_EMAIL],
       subject: `Venta hecha · #${code} · ${branch.shortName}`,
       html,

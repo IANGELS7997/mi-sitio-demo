@@ -1,4 +1,4 @@
-import { INSTALL_APP_URL, customerInstallPath, customerMailButtons, customerOrderUrl } from './customer-mail';
+﻿import { INSTALL_APP_URL, customerInstallPath, customerMailButtons, customerOrderUrl } from './customer-mail';
 import { INSTALL_APP_REMINDER, buildTicketEmail } from './ticket-email';
 
 function check(ok: boolean, message: string) {
@@ -19,7 +19,7 @@ check(buttons.includes('token+secreto'), 'instalar entra con la misma sesion');
 const installPath = customerInstallPath('pedido-1', 'token secreto');
 check(installPath.startsWith('/instalar?'), 'la pantalla abre instalar en el mismo sitio');
 check(installPath.includes('pedido=pedido-1'), 'la pantalla lleva el mismo pedido');
-check(!installPath.includes('lasvaqueras.com'), 'la pantalla no sale del sitio');
+check(!installPath.includes('minegocio.com'), 'la pantalla no sale del sitio');
 
 const ticket = buildTicketEmail({
   id: 'abc-def',
@@ -51,9 +51,9 @@ check(!ticket.html.includes('Pago al restaurante'), 'el ticket no muestra el pag
 check(!ticket.html.includes('Fee de plataforma'), 'el ticket no muestra el fee interno');
 check(ticket.text.includes(INSTALL_APP_URL), 'el texto incluye instalar');
 check(ticket.html.includes('Hola Ana'), 'el ticket saluda a Ana');
-check(ticket.html.includes('Gracias por tu compra. En Las Vaqueras preparamos tu pedido con gusto.'), 'el ticket agradece sin repetir el nombre');
+check(ticket.html.includes('Gracias por tu compra. En Mi Negocio preparamos tu pedido con gusto.'), 'el ticket agradece sin repetir el nombre');
 check(!ticket.html.includes('Gracias por tu compra, Ana'), 'el agradecimiento no repite el nombre');
-check(ticket.text.includes('Gracias por tu compra. En Las Vaqueras preparamos tu pedido con gusto.'), 'el texto agradece sin repetir el nombre');
+check(ticket.text.includes('Gracias por tu compra. En Mi Negocio preparamos tu pedido con gusto.'), 'el texto agradece sin repetir el nombre');
 check(ticket.html.includes('Tiempo estimado: 35 a 45 minutos.'), 'el domicilio anuncia 35 a 45 minutos');
 check(ticket.text.includes('Tiempo estimado: 35 a 45 minutos.'), 'el texto del domicilio anuncia 35 a 45 minutos');
 check(!ticket.html.includes('15 minutos'), 'el ticket de compra no dice 15 minutos');

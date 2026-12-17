@@ -1,4 +1,4 @@
-import * as Sentry from '@sentry/nextjs';
+﻿import * as Sentry from '@sentry/nextjs';
 import { NextResponse } from 'next/server';
 import { withDeliveredAt } from '@/lib/delivered-stamp';
 import { createAdminSupabase } from '@/lib/supabase-admin';
@@ -13,7 +13,7 @@ import {
 export const runtime = 'nodejs';
 
 export async function GET() {
-  return NextResponse.json({ ok: true, service: 'las-vaqueras-uber-direct' });
+  return NextResponse.json({ ok: true, service: 'las-Negocios-uber-direct' });
 }
 
 export async function POST(req: Request) {

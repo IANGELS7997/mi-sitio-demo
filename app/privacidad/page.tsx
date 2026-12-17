@@ -1,4 +1,4 @@
-import { Shield } from 'lucide-react';
+﻿import { Shield } from 'lucide-react';
 import { BRANCHES } from '@/lib/branches';
 import { RESTAURANT_INFO } from '@/lib/restaurant';
 
@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
   const sections = [
     {
       title: '1. Responsable del tratamiento de datos',
-      content: `Las Vaqueras, con domicilio en ${RESTAURANT_INFO.address}, es responsable del tratamiento de sus datos personales en cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).`,
+      content: `Mi Negocio, con domicilio en ${RESTAURANT_INFO.address}, es responsable del tratamiento de sus datos personales en cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).`,
     },
     {
       title: '2. Datos personales recabados',
@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
         </div>
         <div>
           <h1 className="text-2xl font-bold text-white">Aviso de Privacidad</h1>
-          <p className="text-sm text-muted-foreground">Las Vaqueras · LFPDPPP</p>
+          <p className="text-sm text-muted-foreground">Mi Negocio · LFPDPPP</p>
         </div>
       </div>
 

@@ -1,4 +1,4 @@
-import { DISPATCH_ACTIVE_TRIP, HEARTBEAT_STALE_MS, IANGEL_SLUG } from '@/lib/iangel-constants';
+﻿import { DISPATCH_ACTIVE_TRIP, HEARTBEAT_STALE_MS, IANGEL_SLUG } from '@/lib/iangel-constants';
 import { activeRiderKeys, dutyRiderKeys, listRiderPresence, serviceIsBusy } from '@/lib/iangel-presence';
 import { createAdminSupabase } from '@/lib/supabase-admin';
 
@@ -53,7 +53,7 @@ function isPingStale(lastPingAt: string | null | undefined) {
 /**
  * Flags usados en cotización / ruteo.
  * Conectado solo con el interruptor activo y un ping reciente. Si el celular se duerme, Centro pasa a Gestionar.
- * uberDirectEnabled es independiente: Vaqueras puede cotizar Uber aunque IANGEL esté offline.
+ * uberDirectEnabled es independiente: Negocios puede cotizar Uber aunque IANGEL esté offline.
  */
 export async function getRoutingRiderFlags() {
   try {

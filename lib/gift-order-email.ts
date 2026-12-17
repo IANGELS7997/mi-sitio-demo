@@ -1,4 +1,4 @@
-import { branchMailLine } from '@/lib/branches';
+﻿import { branchMailLine } from '@/lib/branches';
 import { customerMailButtons, customerMailLinksText, customerOrderUrl, escMail } from '@/lib/customer-mail';
 import { GIFT_EMAIL_ARRIVAL, GIFT_EMAIL_FINAL } from '@/lib/gift-checkout';
 import { JUMBO_PRODUCT_NAME } from '@/lib/loyalty';
@@ -6,7 +6,7 @@ import { loadLoyaltyMailGuide, type LoyaltyMailGuide } from '@/lib/loyalty-mail'
 import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 import { formatMXN } from '@/lib/pricing';
 
-export const GIFT_ORDER_SUBJECT = 'Pedido de promoción confirmado · Las Vaqueras';
+export const GIFT_ORDER_SUBJECT = 'Pedido de promoción confirmado · Mi Negocio';
 
 export function buildGiftOrderEmail(input: {
   customerName: string;
@@ -79,7 +79,7 @@ export async function sendGiftOrderEmail(input: {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [to],
       subject: message.subject,
       html: message.html,

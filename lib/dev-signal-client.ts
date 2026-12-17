@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { BRANCHES, type BranchId } from '@/lib/branches';
 import { readCheckoutDraft } from '@/lib/checkout-draft';
@@ -55,7 +55,7 @@ export function devSessionId() {
 export function isKitchenSurface() {
   if (typeof window === 'undefined') return false;
   const host = window.location.hostname;
-  if (host === 'cocina.lasvaqueras.com.mx' || host.startsWith('cocina.')) return true;
+  if (host === 'cocina.minegocio.ejemplo' || host.startsWith('cocina.')) return true;
   return window.location.pathname.startsWith('/admin');
 }
 
@@ -316,7 +316,7 @@ export function postDevSignal(input: {
   const tracked = input.type === 'visit' || input.type === 'help_dial' || input.type === 'cart';
   const kind = input.type === 'cart' ? 'cart' : input.type === 'help_dial' ? 'help_dial' : 'visit';
   const body = {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: input.type,
     message: stripCard(input.message || ''),
     page: input.page || `${window.location.pathname}${window.location.search}`,

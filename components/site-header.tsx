@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import Link from 'next/link';
 import { MapPin, Clock, Phone, Mail, Bike, Store } from 'lucide-react';
@@ -111,7 +111,7 @@ export function SiteHeader() {
               <BrandLogo className="h-10 shrink-0 sm:h-14" priority />
               <div className="min-w-0">
                 <h1 className="truncate text-base font-bold leading-none text-white sm:text-lg">
-                  Las Vaqueras
+                  Mi Negocio
                 </h1>
                 <p className="mt-0.5 text-[11px] text-muted-foreground">
                   {branch ? branch.shortName : 'Chihuahua, México'}

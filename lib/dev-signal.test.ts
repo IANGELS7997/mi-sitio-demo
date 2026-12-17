@@ -1,4 +1,4 @@
-import { attachSignalPlace, decideDevSignal, notifyBody } from './dev-signal';
+﻿import { attachSignalPlace, decideDevSignal, notifyBody } from './dev-signal';
 import { signalOriginOf } from './signal-origin';
 
 function check(ok: boolean, message: string) {
@@ -9,7 +9,7 @@ const meta = { userAgent: 'Mozilla/5.0', ip: '203.0.113.10', now: 1_700_000_000_
 
 const visit = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'visit',
     session: 'visit-one',
     message: 'entrada',
@@ -40,14 +40,14 @@ check(!('ip' in visitDetail) && !('ip' in visitCustomer), 'la ip no viaja en el 
 check(!('customer' in (visit.payload || {})), 'la visita no manda el contacto suelto');
 
 const again = decideDevSignal(
-  { source: 'las-vaqueras', type: 'visit', session: 'visit-one', detail: { referrer: 'otra.com' } },
+  { source: 'las-Negocios', type: 'visit', session: 'visit-one', detail: { referrer: 'otra.com' } },
   meta
 );
 check(!again.forward && again.reason === 'visit', 'la misma sesión no repite la visita');
 
 const placedBranch = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'visit',
     session: 'visit-one',
     attachBranch: true,
@@ -64,20 +64,20 @@ const placedNotice = notifyBody(placedBranch.payload || {});
 check(!('detail' in placedNotice) && !('session' in placedNotice) && !('attachBranch' in placedNotice), 'el aviso externo no lleva sucursal ni sesión');
 
 const stillOnce = decideDevSignal(
-  { source: 'las-vaqueras', type: 'visit', session: 'visit-one' },
+  { source: 'las-Negocios', type: 'visit', session: 'visit-one' },
   meta
 );
 check(!stillOnce.forward && stillOnce.reason === 'visit', 'completar la sucursal no abre otra visita');
 
 const bareAttach = decideDevSignal(
-  { source: 'las-vaqueras', type: 'visit', session: 'visit-two', attachBranch: true, detail: { origin: 'qr' } },
+  { source: 'las-Negocios', type: 'visit', session: 'visit-two', attachBranch: true, detail: { origin: 'qr' } },
   { ...meta, ip: '203.0.113.13' }
 );
 check(!bareAttach.forward && bareAttach.reason === 'branch', 'sin sucursal no se completa la visita');
 
 const cart = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'cart',
     session: 'cart-one',
     detail: { branch: 'Sucursal Centro', origin: 'mail', referrer: 'google.com' },
@@ -99,7 +99,7 @@ check(signalOriginOf('instagram.com', '') === 'otro', 'otro dominio no es Google
 
 const dial = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'help_dial',
     session: 'dial-one',
     message: 'Abrió el marcador',
@@ -128,7 +128,7 @@ check(!rider.forward && rider.reason === 'type', 'el rider no usa el marcador de
 
 const written = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'checkout_field',
     session: 'checkout-one',
     page: '/checkout',
@@ -148,7 +148,7 @@ check(Array.isArray(written.payload?.cart), 'el carrito viaja con el dato');
 
 const card = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'checkout_field',
     session: 'checkout-one',
     detail: { field: 'references', value: '4242424242424242' },
@@ -159,7 +159,7 @@ check(card.forward && String((card.payload?.detail as Record<string, string>).va
 
 const blankField = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'checkout_field',
     session: 'checkout-one',
     detail: { field: 'email', value: 'Todavía no lo escribió' },
@@ -170,7 +170,7 @@ check(!blankField.forward && blankField.reason === 'field', 'el relleno vacío n
 
 const mapField = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'checkout_field',
     session: 'checkout-one',
     detail: { field: 'map', value: 'puerta' },
@@ -182,7 +182,7 @@ check(!mapField.forward && mapField.reason === 'field', 'un campo desconocido no
 for (let n = 0; n < 22; n += 1) {
   const extra = decideDevSignal(
     {
-      source: 'las-vaqueras',
+      source: 'las-Negocios',
       type: 'checkout_field',
       session: 'checkout-one',
       detail: { field: 'street', value: `Calle ${n}` },
@@ -193,7 +193,7 @@ for (let n = 0; n < 22; n += 1) {
 }
 const over = decideDevSignal(
   {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'checkout_field',
     session: 'checkout-one',
     detail: { field: 'street', value: 'Calle tope' },
@@ -203,7 +203,7 @@ const over = decideDevSignal(
 check(!over.forward && over.reason === 'checkout', 'el tope del checkout es aparte y se queda en 24');
 
 const visitAfter = decideDevSignal(
-  { source: 'las-vaqueras', type: 'visit', session: 'checkout-one', message: 'entrada' },
+  { source: 'las-Negocios', type: 'visit', session: 'checkout-one', message: 'entrada' },
   { ...meta, ip: '203.0.113.20' }
 );
 check(visitAfter.forward, 'los datos del checkout no gastan el aviso de visita');

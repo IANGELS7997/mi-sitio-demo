@@ -1,8 +1,8 @@
-import { branchMailLine } from '@/lib/branches';
+﻿import { branchMailLine } from '@/lib/branches';
 import { customerMailButtons, customerMailLinksText, customerOrderUrl } from '@/lib/customer-mail';
 import { mailButton, mailDocument, mailParagraph } from '@/lib/mail-shell';
 
-export const UBER_TRACK_SUBJECT = 'Sigue tu pedido con Uber Direct · Las Vaqueras';
+export const UBER_TRACK_SUBJECT = 'Sigue tu pedido con Uber Direct · Mi Negocio';
 export const UBER_TRACK_LINE = 'Tu envío va con Uber Direct. Desde este enlace ves al repartidor.';
 
 function esc(value: unknown) {
@@ -66,7 +66,7 @@ export async function sendUberTrackingEmail(input: {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [to],
       subject: UBER_TRACK_SUBJECT,
       html,

@@ -1,10 +1,10 @@
-import { NextResponse } from 'next/server';
+﻿import { NextResponse } from 'next/server';
 
 export const runtime = 'nodejs';
 
 const ICONS = [
-  { src: '/logo-vaqueras.png', sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
-  { src: '/logo-vaqueras.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' },
+  { src: '/logo-Negocios.png', sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
+  { src: '/logo-Negocios.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' },
 ];
 
 function entryPath(pedido: string, secret: string) {
@@ -19,9 +19,9 @@ export function GET(req: Request) {
   const start = entryPath(url.searchParams.get('pedido') || '', url.searchParams.get('s') || '');
   return NextResponse.json(
     {
-      name: 'Las Vaqueras',
-      short_name: 'Vaqueras',
-      description: 'Pide Papas Vaqueras, Boneless y Hamburguesas a domicilio en Chihuahua.',
+      name: 'Mi Negocio',
+      short_name: 'Negocios',
+      description: 'Pide Papas Negocios, Boneless y Hamburguesas a domicilio en Chihuahua.',
       start_url: start,
       scope: '/',
       display: 'standalone',

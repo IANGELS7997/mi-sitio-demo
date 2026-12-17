@@ -1,4 +1,4 @@
-/** IANGEL / Las Vaqueras delivery routing. Pin: lib/restaurant.ts */
+﻿/** IANGEL / Mi Negocio delivery routing. Pin: lib/restaurant.ts */
 
 /** Círculo en línea recta. 2900.0 m entra; 2900.1 m ya es el siguiente tramo. */
 export const BAND_NEAR_MAX_M = 2900;
@@ -27,7 +27,7 @@ export const SHIFT_START_SEC = 12 * 3600;
 export const SHIFT_END_SEC = 21 * 3600;
 export const SHIFT_WARN_HOUR = 20;
 export const SHIFT_WARN_MINUTE = 50;
-export const IANGEL_SLUG = 'las-vaqueras';
+export const IANGEL_SLUG = 'las-Negocios';
 
 export const DISPATCH_ACTIVE_TRIP = [
   'assigned',

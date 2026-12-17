@@ -1,9 +1,9 @@
-import { escMail, customerMailButtons, customerMailLinksText, customerOrderUrl } from '@/lib/customer-mail';
+﻿import { escMail, customerMailButtons, customerMailLinksText, customerOrderUrl } from '@/lib/customer-mail';
 import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 import { formatMXN } from '@/lib/pricing';
 import type { CartItem } from '@/types';
 
-export const REFUND_NOTICE_TO = ['iangels7997@gmail.com', 'servicio@lasvaqueras.com.mx'] as const;
+export const REFUND_NOTICE_TO = ['iangels7997@gmail.com', 'servicio@minegocio.ejemplo'] as const;
 
 export type RefundNoticeInput = {
   orderId: string;
@@ -93,7 +93,7 @@ export function customerRefundDecisionMail(input: {
       ? `Aceptamos tu solicitud. ${money} vuelven a tu tarjeta.`
       : `Aceptamos tu solicitud. ${money} de comida y envío quedan en tu próxima compra.`
     : `No se aprobó el reembolso.${input.note ? ` ${input.note}` : ''}`;
-  const subject = `${input.accepted ? 'Reembolso aceptado' : 'Reembolso no aprobado'} · #${input.folio} · Las Vaqueras`;
+  const subject = `${input.accepted ? 'Reembolso aceptado' : 'Reembolso no aprobado'} · #${input.folio} · Mi Negocio`;
   const html = mailDocument({
     eyebrow: 'Reembolso',
     title: input.accepted ? 'Reembolso aceptado' : 'Reembolso no aprobado',

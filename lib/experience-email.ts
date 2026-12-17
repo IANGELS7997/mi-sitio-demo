@@ -1,4 +1,4 @@
-import { branchMailLine } from '@/lib/branches';
+﻿import { branchMailLine } from '@/lib/branches';
 import {
   customerCopyBcc,
   customerMailButtons,
@@ -9,7 +9,7 @@ import {
 } from '@/lib/customer-mail';
 import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 
-export const EXPERIENCE_SUBJECT = 'Califica tu experiencia · Las Vaqueras';
+export const EXPERIENCE_SUBJECT = 'Califica tu experiencia · Mi Negocio';
 
 /** Desde que sale el ticket, no desde la entrega. */
 export const EXPERIENCE_WAIT_MS = 90 * 60 * 1000;
@@ -80,7 +80,7 @@ export async function sendExperienceEmail(input: {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [to],
       bcc: customerCopyBcc(to),
       subject: message.subject,
@@ -117,7 +117,7 @@ export async function sendExperienceResultNotice(input: {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [DEVELOPER_ORDER_COPY],
       subject: `Calificación · #${input.code} · ${input.stars} estrellas`,
       text: lines.join('\n'),

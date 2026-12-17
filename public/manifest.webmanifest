@@ -1,7 +1,7 @@
-{
-  "name": "Las Vaqueras",
-  "short_name": "Vaqueras",
-  "description": "Pide Papas Vaqueras, Boneless y Hamburguesas a domicilio en Chihuahua.",
+﻿{
+  "name": "Mi Negocio",
+  "short_name": "Negocios",
+  "description": "Pide Papas Negocios, Boneless y Hamburguesas a domicilio en Chihuahua.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0a0a",
@@ -9,13 +9,13 @@
   "lang": "es-MX",
   "icons": [
     {
-      "src": "/logo-vaqueras.png",
+      "src": "/logo-Negocios.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/logo-vaqueras.png",
+      "src": "/logo-Negocios.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

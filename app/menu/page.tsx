@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -172,12 +172,12 @@ export default function MenuPage() {
 
       <div className="mb-6 text-center animate-fade-in-up">
         <h2 className="text-2xl font-bold text-white sm:text-3xl">
-          Las papas vaqueras mas famosas de <span className="text-brand-500">Chihuahua</span>
+          Las papas Negocios mas famosas de <span className="text-brand-500">Chihuahua</span>
         </h2>
         <p className="mt-1.5 text-sm text-muted-foreground">
           {viewOnly
             ? 'Estamos cerrados. Puedes ver el menú; el pedido se habilita al abrir.'
-            : 'Papas Vaqueras, Boneless, Hamburguesas y más.'}
+            : 'Papas Negocios, Boneless, Hamburguesas y más.'}
         </p>
       </div>
 

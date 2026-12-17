@@ -1,4 +1,4 @@
-import { NextResponse } from 'next/server';
+﻿import { NextResponse } from 'next/server';
 import { iangelAllowedOrigins } from '@/lib/iangel-auth';
 import { decideDevSignal, attachSignalPlace, forwardDevSignal, type DevSignalInput } from '@/lib/dev-signal';
 import { saveOpsSignal } from '@/lib/iangel-ops';
@@ -6,8 +6,8 @@ import { saveOpsSignal } from '@/lib/iangel-ops';
 export const runtime = 'nodejs';
 
 const STORE_ORIGINS = [
-  'https://lasvaqueras.com.mx',
-  'https://www.lasvaqueras.com.mx',
+  'https://minegocio.ejemplo',
+  'https://www.minegocio.ejemplo',
   'http://localhost:3000',
   'http://127.0.0.1:3000',
 ];

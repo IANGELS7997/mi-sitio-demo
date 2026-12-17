@@ -1,4 +1,4 @@
-import { branchById, isBranchOpen, type BranchId } from '@/lib/branches';
+﻿import { branchById, isBranchOpen, type BranchId } from '@/lib/branches';
 import {
   FAR_NOTICE_MIN_M,
   OUTER_FEE_MXN,
@@ -24,7 +24,7 @@ export type RoutingInput = {
   now?: Date;
   riderActive: boolean;
   riderBusy: boolean;
-  /** Rider deliberately enables Uber Direct for Las Vaqueras checkout. */
+  /** Rider deliberately enables Uber Direct for Mi Negocio checkout. */
   uberDirectEnabled?: boolean;
   priceBaseTotal: number;
   uberQuoteFee?: number | null;

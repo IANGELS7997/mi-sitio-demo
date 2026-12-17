@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import { getMenuItemById } from '@/lib/mock-data';
 
 const expected: Record<string, string[]> = {
@@ -10,7 +10,7 @@ const expected: Record<string, string[]> = {
   'hamburguesa-pollo': ['Jamón', 'Queso', 'Aguacate'],
   'hamburguesa-fajita': ['Queso', 'Aguacate', 'Fajitas de res'],
   'torta-lomo': ['Jamón', 'Queso', 'Aguacate'],
-  'torta-vaquera': ['Tocino', 'Carne de hamburguesa', 'Jamón', 'Queso', 'Aguacate'],
+  'torta-Negocio': ['Tocino', 'Carne de hamburguesa', 'Jamón', 'Queso', 'Aguacate'],
   hamburguesita: ['Queso', 'Mayonesa', 'Catsup'],
 };
 

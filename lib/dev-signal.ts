@@ -1,4 +1,4 @@
-import { CHECKOUT_FIELDS } from './checkout-field';
+﻿import { CHECKOUT_FIELDS } from './checkout-field';
 
 const HOUR_MS = 60 * 60 * 1000;
 const SESSION_CAP = 40;
@@ -76,7 +76,7 @@ function prune(map: Map<string, Bucket>, now: number) {
 function sourceOf(value: unknown) {
   const source = clip(value, 40);
   if (source === 'iangel-rider') return 'iangel-rider';
-  if (!source || source === 'las-vaqueras') return 'las-vaqueras';
+  if (!source || source === 'las-Negocios') return 'las-Negocios';
   return '';
 }
 
@@ -196,7 +196,7 @@ function decideCheckoutField(
   if (branch === 'centro' || branch === 'norte' || branch === 'sur') detail.branch = branch;
 
   const payload: Record<string, unknown> = {
-    source: 'las-vaqueras',
+    source: 'las-Negocios',
     type: 'checkout_field',
     message: `Escribió ${label.phrase}: ${value}`,
     page: clip(input.page, 300),
@@ -220,7 +220,7 @@ export function decideDevSignal(
   const source = sourceOf(input.source);
   const type = clip(input.type, 40);
   const allowed =
-    source === 'iangel-rider' ? RIDER_TYPES.has(type) : source === 'las-vaqueras' && STORE_TYPES.has(type);
+    source === 'iangel-rider' ? RIDER_TYPES.has(type) : source === 'las-Negocios' && STORE_TYPES.has(type);
   if (!allowed) return { forward: false, reason: 'type' };
 
   const now = meta.now ?? Date.now();

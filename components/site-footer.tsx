@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -16,10 +16,10 @@ export function SiteFooter() {
           <div>
             <div className="flex items-center gap-2 mb-3">
               <BrandLogo className="h-10" />
-              <span className="font-bold text-white">Las Vaqueras</span>
+              <span className="font-bold text-white">Mi Negocio</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              Las mejores Papas Vaqueras, Boneless y Hamburguesas a domicilio en Chihuahua.
+              Las mejores Papas Negocios, Boneless y Hamburguesas a domicilio en Chihuahua.
             </p>
           </div>
 
@@ -66,7 +66,7 @@ export function SiteFooter() {
 
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-border/60 pt-6 sm:flex-row">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Las Vaqueras. Todos los derechos reservados.
+            © {new Date().getFullYear()} Mi Negocio. Todos los derechos reservados.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link

@@ -1,4 +1,4 @@
-/** Live destination = dueño Las Vaqueras. No reutilizar. */
+﻿/** Live destination = dueño Mi Negocio. No reutilizar. */
 export const STRIPE_CONNECT_OWNER_LIVE = 'acct_1UDqrILSkdFzTSOj';
 
 /** Express desarrollador eliminado el 2026-09-19. Nunca usarlo como destination. */

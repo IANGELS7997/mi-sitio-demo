@@ -1,5 +1,5 @@
-/**
- * Cierre de Las Vaqueras (9 nov 2026).
+﻿/**
+ * Cierre de Mi Negocio (9 nov 2026).
  * El sitio del cliente y la cocina quedan en blanco. En el dominio público
  * siguen IANGEL, ops, cron, store-status y el webhook de Uber.
  * Para volver a encender, ver docs/REVOCACION.md.

@@ -1,4 +1,4 @@
-import webpush from 'web-push';
+﻿import webpush from 'web-push';
 import { getOrCreateRider } from '@/lib/iangel-state';
 import { listRiderPresence, saveRiderPresence } from '@/lib/iangel-presence';
 import { createAdminSupabase } from '@/lib/supabase-admin';
@@ -13,7 +13,7 @@ type PushPayload = {
 function configureVapid() {
   const publicKey = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY || process.env.VAPID_PUBLIC_KEY;
   const privateKey = process.env.VAPID_PRIVATE_KEY;
-  const subject = process.env.VAPID_SUBJECT || 'mailto:soporte@lasvaqueras.com.mx';
+  const subject = process.env.VAPID_SUBJECT || 'mailto:soporte@minegocio.ejemplo';
   if (!publicKey || !privateKey) return null;
   webpush.setVapidDetails(subject, publicKey, privateKey);
   return { publicKey, privateKey };

@@ -1,4 +1,4 @@
-import { RESTAURANT_INFO } from '@/lib/restaurant';
+﻿import { RESTAURANT_INFO } from '@/lib/restaurant';
 
 type OrgToken = {
   access_token: string;
@@ -138,7 +138,7 @@ export async function createDirectSubOrganization(input: {
         email: input.contactEmail,
         phone_details: mxPhoneDetails(),
         first_name: input.firstName || 'Admin',
-        last_name: input.lastName || 'Vaqueras',
+        last_name: input.lastName || 'Negocios',
       },
     },
     hierarchy_info: {

@@ -1,4 +1,4 @@
-import { NextResponse } from 'next/server';
+﻿import { NextResponse } from 'next/server';
 import {
   CUSTOMER_COOKIE,
   customerCookieOptions,
@@ -36,7 +36,7 @@ export async function POST(req: Request) {
   });
   const parts = String(order.data.customer_name || '').trim().split(/\s+/);
   const first = firstName || parts[0] || 'Cliente';
-  const last = lastName || parts.slice(1).join(' ') || 'Vaqueras';
+  const last = lastName || parts.slice(1).join(' ') || 'Negocios';
 
   const profile = await upsertCustomer(supabase, {
     firstName: first,

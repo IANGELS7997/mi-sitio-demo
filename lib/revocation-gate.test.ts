@@ -1,11 +1,11 @@
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import { revocationDecision } from './revocation-gate';
 
-const kitchen = 'cocina.lasvaqueras.com.mx';
+const kitchen = 'cocina.minegocio.ejemplo';
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/',
     kitchenHost: kitchen,
     local: false,
@@ -15,7 +15,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'www.lasvaqueras.com.mx',
+    host: 'www.minegocio.ejemplo',
     pathname: '/menu',
     kitchenHost: kitchen,
     local: false,
@@ -25,7 +25,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/checkout',
     kitchenHost: kitchen,
     local: false,
@@ -35,7 +35,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/api/checkout',
     kitchenHost: kitchen,
     local: false,
@@ -45,7 +45,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/api/iangel/queue',
     kitchenHost: kitchen,
     local: false,
@@ -55,7 +55,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/api/ops/health',
     kitchenHost: kitchen,
     local: false,
@@ -65,7 +65,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/api/store-status',
     kitchenHost: kitchen,
     local: false,
@@ -75,7 +75,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/api/cron/experience-email',
     kitchenHost: kitchen,
     local: false,
@@ -85,7 +85,7 @@ assert.equal(
 
 assert.equal(
   revocationDecision({
-    host: 'lasvaqueras.com.mx',
+    host: 'minegocio.ejemplo',
     pathname: '/api/uber/webhook',
     kitchenHost: kitchen,
     local: false,

@@ -1,4 +1,4 @@
-import { BILLING_FORM_URL, billingMailButton, billingMailText, orderCanRequestInvoice } from './billing-form';
+﻿import { BILLING_FORM_URL, billingMailButton, billingMailText, orderCanRequestInvoice } from './billing-form';
 import { buildTicketEmail } from './ticket-email';
 import { buildEnrouteEmail } from './enroute-email';
 import { buildArrivalEmail } from './arrival-email';
@@ -13,7 +13,7 @@ check(orderCanRequestInvoice('delivered'), 'un pedido entregado puede facturar')
 check(orderCanRequestInvoice('cancelled'), 'un pedido cancelado ya pagado puede facturar');
 check(!orderCanRequestInvoice('awaiting_payment'), 'el pago pendiente no factura');
 
-const shared = customerMailButtons('https://lasvaqueras.com.mx/orders/1');
+const shared = customerMailButtons('https://minegocio.ejemplo/orders/1');
 check(!shared.includes('Facturación'), 'los demás correos no llevan facturación');
 check(!shared.includes(BILLING_FORM_URL), 'el enlace no se cuela en los botones compartidos');
 check(!shared.includes('Recuerda agregar la app'), 'la frase no se cuela en los demás correos');

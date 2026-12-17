@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -269,7 +269,7 @@ export function CustomerAccountSheet() {
             {showPromos || showOrders
               ? 'Usa Atrás para volver al perfil'
               : customer
-                ? 'Tus datos y pedidos de Las Vaqueras'
+                ? 'Tus datos y pedidos de Mi Negocio'
                 : isOpen
                   ? 'Entra con el nombre, apellido y celular de tu compra'
                   : 'Estamos cerrados: crea tu perfil con nombre, apellido, celular y correo'}

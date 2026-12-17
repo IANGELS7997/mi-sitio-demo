@@ -1,4 +1,4 @@
-import { buildArrivalEmail } from './arrival-email';
+﻿import { buildArrivalEmail } from './arrival-email';
 import { buildEnrouteEmail } from './enroute-email';
 import { buildGiftOrderEmail } from './gift-order-email';
 import { loyaltyGuideForOrder, loyaltyGuideFromPaidOrders, loyaltyMailGuide } from './loyalty-mail';
@@ -78,7 +78,7 @@ const noProfile = loyaltyGuideForOrder({
 });
 check(noProfile.text.includes('Vas en el pedido 1.'), 'sin perfil este pedido es el 1');
 
-const thanks = 'Gracias por tu compra. En Las Vaqueras preparamos tu pedido con gusto.';
+const thanks = 'Gracias por tu compra. En Mi Negocio preparamos tu pedido con gusto.';
 
 const ticket = buildTicketEmail(
   {

@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import { DEVELOPER_ORDER_COPY } from '@/lib/customer-mail';
 import type { PurchaseNoticeRow } from '@/lib/developer-purchase-email';
 import { buildKitchenNotice } from '@/lib/kitchen-notice-email';
@@ -121,6 +121,6 @@ assert.equal(mail.subject, 'Cocina aceptó · #AB12 · Sucursal Centro');
 assert.match(mail.text, /Cocina aceptó el pedido/);
 assert.match(mail.text, /Ana López/);
 assert.doesNotMatch(mail.text, /Venta hecha/);
-assert.doesNotMatch(mail.text, /servicio@lasvaqueras/);
+assert.doesNotMatch(mail.text, /servicio@minegocio/);
 
 console.log('kitchen-notice tests: ok');

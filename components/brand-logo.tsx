@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
 interface BrandLogoProps {
@@ -11,19 +10,17 @@ interface BrandLogoProps {
 
 export function BrandLogo({
   className,
-  width = 112,
-  height = 56,
-  alt = 'Las Vaqueras',
-  priority = false,
+  alt = 'Mi Negocio',
 }: BrandLogoProps) {
   return (
-    <Image
-      src="/logo-vaqueras.png"
-      alt={alt}
-      width={width}
-      height={height}
-      className={cn('object-contain', className, 'w-auto')}
-      priority={priority}
-    />
+    <span
+      aria-label={alt}
+      className={cn(
+        'inline-flex items-center font-bold tracking-tight text-foreground text-lg sm:text-xl whitespace-nowrap',
+        className
+      )}
+    >
+      Mi Negocio
+    </span>
   );
 }

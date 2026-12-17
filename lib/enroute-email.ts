@@ -1,4 +1,4 @@
-import * as Sentry from '@sentry/nextjs';
+﻿import * as Sentry from '@sentry/nextjs';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { branchMailLine } from '@/lib/branches';
 import { billingMailButton, billingMailText } from '@/lib/billing-form';
@@ -12,7 +12,7 @@ import { RESTAURANT_INFO } from '@/lib/restaurant';
 const HEADING = new Set(['picked_up', 'en_route']);
 const CLOSED = new Set(['delivered', 'cancelled', 'incident', 'delivered_unclaimed']);
 
-export const ENROUTE_SUBJECT = 'Tu pedido va en camino · Las Vaqueras';
+export const ENROUTE_SUBJECT = 'Tu pedido va en camino · Mi Negocio';
 export const ENROUTE_LINE = ENROUTE_ARRIVAL_LINE;
 
 export type EnrouteCandidate = {
@@ -111,7 +111,7 @@ export async function sendEnrouteEmail(input: {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [to],
       subject: message.subject,
       html: message.html,

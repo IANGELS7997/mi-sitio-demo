@@ -1,4 +1,4 @@
-import { branchMailLine } from '@/lib/branches';
+﻿import { branchMailLine } from '@/lib/branches';
 import { billingMailButton, billingMailText } from '@/lib/billing-form';
 import { customerMailButtons, customerMailLinksText, customerOrderUrl, INSTALL_APP_REMINDER } from '@/lib/customer-mail';
 import { loadLoyaltyMailGuide, type LoyaltyMailGuide } from '@/lib/loyalty-mail';
@@ -34,7 +34,7 @@ export function shouldSendArrivalEmail(input: {
   return email.includes('@');
 }
 
-export const ARRIVAL_SUBJECT = 'Tu repartidor llegó · Las Vaqueras';
+export const ARRIVAL_SUBJECT = 'Tu repartidor llegó · Mi Negocio';
 
 export function buildArrivalEmail(input: {
   customerName: string;
@@ -98,7 +98,7 @@ export async function sendArrivalEmail(input: {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [to],
       subject: message.subject,
       html: message.html,

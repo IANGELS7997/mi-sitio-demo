@@ -1,6 +1,6 @@
-import { mailButton } from '@/lib/mail-shell';
+﻿import { mailButton } from '@/lib/mail-shell';
 
-export const CUSTOMER_SITE = 'https://lasvaqueras.com.mx';
+export const CUSTOMER_SITE = 'https://minegocio.ejemplo';
 export const INSTALL_APP_URL = `${CUSTOMER_SITE}/instalar`;
 
 /** Solo en el ticket, el correo de en camino y el de llegada. */

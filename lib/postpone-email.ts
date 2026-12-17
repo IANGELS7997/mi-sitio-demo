@@ -1,4 +1,4 @@
-import { branchMailLine } from '@/lib/branches';
+﻿import { branchMailLine } from '@/lib/branches';
 import {
   customerMailButtons,
   customerMailLinksText,
@@ -10,7 +10,7 @@ import { purchaseNoticeLines, type PurchaseNoticeRow } from '@/lib/developer-pur
 import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 import { postponePromise } from '@/lib/postpone';
 
-const FROM = () => process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>';
+const FROM = () => process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>';
 
 export function postponeCustomerCopy(input: {
   customerName: string;
@@ -40,7 +40,7 @@ export function postponeCustomerCopy(input: {
     customerMailLinksText(track),
     branchMailLine(input.branchId),
   ].join('\n');
-  return { subject: 'Tu pedido tarda un poco más · Las Vaqueras', html, text };
+  return { subject: 'Tu pedido tarda un poco más · Mi Negocio', html, text };
 }
 
 export async function sendPostponeEmails(row: PurchaseNoticeRow, delayMinutes: number) {

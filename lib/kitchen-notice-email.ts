@@ -1,4 +1,4 @@
-import * as Sentry from '@sentry/nextjs';
+﻿import * as Sentry from '@sentry/nextjs';
 import { DEVELOPER_ORDER_COPY, escMail } from '@/lib/customer-mail';
 import { purchaseNoticeLines, type PurchaseNoticeRow } from '@/lib/developer-purchase-email';
 import { syncIangelOpsKitchen, type IangelOpsRow } from '@/lib/iangel-ops';
@@ -13,7 +13,7 @@ import { mapDbOrder, type DbOrderRow } from '@/lib/orders-map';
 import type { createAdminSupabase } from '@/lib/supabase-admin';
 import type { Order } from '@/types';
 
-const FROM = () => process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>';
+const FROM = () => process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>';
 
 type Client = ReturnType<typeof createAdminSupabase>;
 

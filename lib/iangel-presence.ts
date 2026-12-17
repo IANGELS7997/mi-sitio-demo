@@ -1,4 +1,4 @@
-import { ANGEL_RIDER_KEY } from '@/lib/iangel-auth';
+﻿import { ANGEL_RIDER_KEY } from '@/lib/iangel-auth';
 import { HEARTBEAT_STALE_MS } from '@/lib/iangel-constants';
 import { isActiveTrip } from '@/lib/iangel-order';
 import { createAdminSupabase } from '@/lib/supabase-admin';
@@ -82,7 +82,7 @@ export async function mirrorServiceActive(anyoneActive: boolean) {
   await supabase
     .from('iangel_riders')
     .update({ rider_active: anyoneActive, updated_at: new Date().toISOString() })
-    .eq('slug', 'las-vaqueras');
+    .eq('slug', 'las-Negocios');
 }
 
 export function tripIsOpen(row: { dispatch_status?: string | null; status?: string | null }) {

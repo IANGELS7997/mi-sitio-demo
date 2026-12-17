@@ -1,4 +1,4 @@
-import { branchMailLine } from '@/lib/branches';
+﻿import { branchMailLine } from '@/lib/branches';
 import {
   customerMailButtons,
   customerMailLinksText,
@@ -9,7 +9,7 @@ import {
 import { purchaseNoticeLines, type PurchaseNoticeRow } from '@/lib/developer-purchase-email';
 import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 
-const FROM = () => process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>';
+const FROM = () => process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>';
 
 export type HandoffPinSource = 'kitchen' | 'panel';
 
@@ -46,7 +46,7 @@ export function buildHandoffPinEmail(input: {
     customerMailLinksText(track),
     branchMailLine(input.branchId),
   ].join('\n');
-  return { subject: 'Tu clave de entrega · Las Vaqueras', html, text };
+  return { subject: 'Tu clave de entrega · Mi Negocio', html, text };
 }
 
 export function handoffPinInternalCopy(row: PurchaseNoticeRow, pin: string, source: HandoffPinSource) {

@@ -1,4 +1,4 @@
-import './globals.css';
+﻿import './globals.css';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { CartProvider } from '@/lib/cart-context';
@@ -13,9 +13,9 @@ import { PwaRegister } from '@/components/pwa-register';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Las Vaqueras | Papas, Boneless y Hamburguesas a Domicilio',
+  title: 'Mi Negocio | Papas, Boneless y Hamburguesas a Domicilio',
   description:
-    'Pide tus Papas Vaqueras, Boneless, Hamburguesas y Tortas a domicilio en Chihuahua. Entrega rápida y pago en línea.',
+    'Pide tus Papas Negocios, Boneless, Hamburguesas y Tortas a domicilio en Chihuahua. Entrega rápida y pago en línea.',
   manifest: '/manifest.webmanifest',
   themeColor: '#f97316',
   viewport: {
@@ -24,12 +24,12 @@ export const metadata: Metadata = {
     viewportFit: 'cover',
   },
   icons: {
-    icon: '/logo-vaqueras.png',
-    apple: '/logo-vaqueras.png',
+    icon: '/logo-Negocios.png',
+    apple: '/logo-Negocios.png',
   },
   appleWebApp: {
     capable: true,
-    title: 'Las Vaqueras',
+    title: 'Mi Negocio',
     statusBarStyle: 'black-translucent',
   },
 };

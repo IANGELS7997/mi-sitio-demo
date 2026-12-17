@@ -1,11 +1,11 @@
-import { branchById } from '@/lib/branches';
+﻿import { branchById } from '@/lib/branches';
 import { kitchenProgressLabel } from '@/lib/kitchen-notice';
 import { kitchenStatusLabel } from '@/lib/order-lifecycle';
 import { RESTAURANT_INFO } from '@/lib/restaurant';
 import type { CartItem } from '@/types';
 
 const DEFAULT_URL = 'https://fcuknxeakjbpqevlwswu.supabase.co/functions/v1/iangel-ops';
-const SLUG = 'las-vaqueras';
+const SLUG = 'las-Negocios';
 const PICKED_UP = new Set(['picked_up', 'en_route', 'arrived', 'waiting_customer']);
 
 export type IangelOpsRow = {

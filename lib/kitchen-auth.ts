@@ -1,10 +1,10 @@
-import { isBranchId, type BranchId } from '@/lib/branches';
+﻿import { isBranchId, type BranchId } from '@/lib/branches';
 
 export const KITCHEN_COOKIE = 'lv_kitchen';
-const TOKEN_PREFIX = 'las-vaqueras-kitchen:';
+const TOKEN_PREFIX = 'las-Negocios-kitchen:';
 
 export function getKitchenHost() {
-  return (process.env.NEXT_PUBLIC_KITCHEN_HOST || 'cocina.lasvaqueras.com.mx').toLowerCase();
+  return (process.env.NEXT_PUBLIC_KITCHEN_HOST || 'cocina.minegocio.ejemplo').toLowerCase();
 }
 
 export function hostnameOf(hostHeader: string | null | undefined) {

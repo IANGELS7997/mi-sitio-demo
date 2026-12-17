@@ -1,4 +1,4 @@
-import { branchById, type BranchId } from '@/lib/branches';
+﻿import { branchById, type BranchId } from '@/lib/branches';
 import { mailButton, mailDocument, mailNote, mailParagraph } from '@/lib/mail-shell';
 
 export const KITCHEN_STATION_ID = 'main';
@@ -9,7 +9,7 @@ export const KITCHEN_ALERT_COOLDOWN_MS = 10 * 60_000;
 
 export const KITCHEN_OPS_EMAILS = [
   'iangels7997@gmail.com',
-  'servicio@lasvaqueras.com.mx',
+  'servicio@minegocio.ejemplo',
 ] as const;
 
 export type KitchenStationRow = {
@@ -101,7 +101,7 @@ async function sendOpsEmail(input: { subject: string; text: string; html: string
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [...KITCHEN_OPS_EMAILS],
       subject: input.subject,
       text: input.text,
@@ -168,7 +168,7 @@ export async function sendKitchenOfflineAlert(args: {
   }
   if (args.reason === 'order_while_offline') {
     subject = `Urgente: pedido pagado y cocina offline · ${branch.shortName}`;
-    lead = `Un cliente ya pagó en ${branch.shortName}${args.shortCode ? ` (orden ${args.shortCode})` : args.orderId ? ` (orden ${args.orderId.slice(0, 8)})` : ''} y el panel de esa sucursal no está activo. Hay que entrar con el usuario ${branch.username} en cocina.lasvaqueras.com.mx.`;
+    lead = `Un cliente ya pagó en ${branch.shortName}${args.shortCode ? ` (orden ${args.shortCode})` : args.orderId ? ` (orden ${args.orderId.slice(0, 8)})` : ''} y el panel de esa sucursal no está activo. Hay que entrar con el usuario ${branch.username} en cocina.minegocio.ejemplo.`;
   }
 
   const text = [
@@ -176,8 +176,8 @@ export async function sendKitchenOfflineAlert(args: {
     '',
     `Hora: ${when}`,
     `Local: ${place}`,
-    'Qué hacer: abrir https://cocina.lasvaqueras.com.mx , iniciar turno, dejar impresión automática encendida y no cerrar esa pestaña.',
-    'Avisos: Angel (iangels7997@gmail.com) y dueño (servicio@lasvaqueras.com.mx).',
+    'Qué hacer: abrir https://cocina.minegocio.ejemplo , iniciar turno, dejar impresión automática encendida y no cerrar esa pestaña.',
+    'Avisos: Angel (iangels7997@gmail.com) y dueño (servicio@minegocio.ejemplo).',
   ].join('\n');
 
   const html = mailDocument({
@@ -187,11 +187,11 @@ export async function sendKitchenOfflineAlert(args: {
       mailParagraph(lead),
       mailNote(`<strong style="color:#111111;">Hora:</strong> ${when}<br/><strong style="color:#111111;">Local:</strong> ${place}`),
       mailParagraph('<strong style="color:#111111;">Qué hacer ahora</strong>'),
-      mailParagraph('1. Abrir cocina.lasvaqueras.com.mx'),
+      mailParagraph('1. Abrir cocina.minegocio.ejemplo'),
       mailParagraph('2. Iniciar turno'),
       mailParagraph('3. Dejar impresión automática encendida'),
       mailParagraph('4. No cerrar esa pestaña durante el servicio'),
-      mailButton('https://cocina.lasvaqueras.com.mx', 'Abrir cocina', 'primary'),
+      mailButton('https://cocina.minegocio.ejemplo', 'Abrir cocina', 'primary'),
       mailParagraph('Este aviso se envió a Angel y al correo del negocio.'),
     ].join(''),
   });

@@ -1,4 +1,4 @@
-import { EXPERIENCE_SUBJECT, EXPERIENCE_WAIT_MS, buildExperienceEmail, experienceEmailDue } from './experience-email';
+﻿import { EXPERIENCE_SUBJECT, EXPERIENCE_WAIT_MS, buildExperienceEmail, experienceEmailDue } from './experience-email';
 
 function check(ok: boolean, message: string) {
   if (!ok) throw new Error(message);
@@ -17,7 +17,7 @@ const message = buildExperienceEmail({
   orderId: 'pedido-prueba',
   branchId: 'centro',
 });
-check(EXPERIENCE_SUBJECT === 'Califica tu experiencia · Las Vaqueras', 'el asunto pide calificar la experiencia');
+check(EXPERIENCE_SUBJECT === 'Califica tu experiencia · Mi Negocio', 'el asunto pide calificar la experiencia');
 check(message.subject === EXPERIENCE_SUBJECT, 'el correo usa ese asunto');
 check(message.html.includes('Califica tu experiencia'), 'el título está en el correo');
 check(!message.html.includes('Tu opinión'), 'el correo ya no lleva la ceja');

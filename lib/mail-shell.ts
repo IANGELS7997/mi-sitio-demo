@@ -1,5 +1,5 @@
-const FONT = 'Inter,Segoe UI,Arial,sans-serif';
-const LOGO = 'https://lasvaqueras.com.mx/logo-vaqueras.png';
+﻿const FONT = 'Inter,Segoe UI,Arial,sans-serif';
+const LOGO = 'https://minegocio.ejemplo/logo-Negocios.png';
 
 export type MailButtonKind = 'primary' | 'secondary' | 'billing';
 
@@ -68,7 +68,7 @@ ${input.footer}
 </tr>
 <tr>
 <td align="center" bgcolor="#ffffff" style="padding:32px 32px 0;background-color:#ffffff;">
-<img src="${LOGO}" alt="Las Vaqueras" width="112" style="display:block;margin:0 auto;border:0;outline:none;">
+<img src="${LOGO}" alt="Mi Negocio" width="112" style="display:block;margin:0 auto;border:0;outline:none;">
 </td>
 </tr>
 <tr>

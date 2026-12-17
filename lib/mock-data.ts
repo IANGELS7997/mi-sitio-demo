@@ -1,9 +1,9 @@
-import type { MenuItem, Category, ComboUpgrade, OptionChoice, ProductExtra } from '@/types';
+﻿import type { MenuItem, Category, ComboUpgrade, OptionChoice, ProductExtra } from '@/types';
 
 export const CATEGORIES: Category[] = [
   { id: 'combos', name: 'Hamburguesas', icon: 'Beef' },
   { id: 'tortas', name: 'Tortas', icon: 'Beef' },
-  { id: 'papas', name: 'Papas Vaqueras', icon: 'Flame' },
+  { id: 'papas', name: 'Papas Negocios', icon: 'Flame' },
   { id: 'boneless', name: 'Boneless', icon: 'Drumstick' },
   { id: 'peques', name: 'Para los peques', icon: 'Drumstick' },
   { id: 'bebidas', name: 'Bebidas', icon: 'CupSoda' },
@@ -40,7 +40,7 @@ const COMBO_UPGRADES: ComboUpgrade[] = [
   },
 ];
 
-/** Fajita y Torta Vaquera: combo grande $189 en carta. */
+/** Fajita y Torta Negocio: combo grande $189 en carta. */
 const COMBO_UPGRADES_189: ComboUpgrade[] = [
   { ...COMBO_UPGRADES[0] },
   { ...COMBO_UPGRADES[1], price_base: 50 },
@@ -166,12 +166,12 @@ export const MENU_ITEMS: MenuItem[] = [
     removals: dishRemovals('jamon', 'queso', 'aguacate'),
   },
   {
-    id: 'torta-vaquera',
-    name: 'Torta Vaquera',
+    id: 'torta-Negocio',
+    name: 'Torta Negocio',
     description: 'Lomo deshebrado doradito, tocino, carne de burguer, jamón, queso y aguacate. Una torta tremenda!',
     category: 'tortas',
     price_base: 139,
-    image: '/menu/torta-vaquera.jpg',
+    image: '/menu/torta-Negocio.jpg',
     extras: PRODUCT_EXTRAS,
     removals: dishRemovals('tocino', 'carne', 'jamon', 'queso', 'aguacate'),
     comboUpgrades: COMBO_UPGRADES_189,

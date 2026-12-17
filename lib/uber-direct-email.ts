@@ -1,4 +1,4 @@
-import { mailDocument, mailParagraph } from '@/lib/mail-shell';
+﻿import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 
 const DEVELOPER_EMAIL = 'iangels7997@gmail.com';
 
@@ -39,7 +39,7 @@ export async function sendUberDirectNotice(input: { enabled: boolean; actor: str
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: [DEVELOPER_EMAIL],
       subject: `Uber Direct ${state} · IANGEL`,
       html,

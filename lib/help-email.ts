@@ -1,4 +1,4 @@
-import { customerHelpCopy, HELP_LABELS, type HelpKind, type HelpPay } from '@/lib/rider-help';
+﻿import { customerHelpCopy, HELP_LABELS, type HelpKind, type HelpPay } from '@/lib/rider-help';
 import { customerCopyBcc, customerMailButtons, customerMailLinksText, customerOrderUrl, escMail } from '@/lib/customer-mail';
 import { mailDocument, mailParagraph } from '@/lib/mail-shell';
 import { customerRefundDecisionMail, refundRequestMail, REFUND_NOTICE_TO, type RefundNoticeInput } from '@/lib/refund-notice';
@@ -16,7 +16,7 @@ async function send(to: string | string[], subject: string, html: string, text: 
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.RESEND_FROM_EMAIL || 'Las Vaqueras <noreply@lasvaqueras.com.mx>',
+      from: process.env.RESEND_FROM_EMAIL || 'Mi Negocio <noreply@minegocio.ejemplo>',
       to: dest,
       ...(bcc && bcc.length > 0 ? { bcc } : {}),
       subject,
@@ -54,7 +54,7 @@ export async function sendHelpEmails(input: {
     });
     await send(
       input.customerEmail,
-      `${label} · #${folio} · Las Vaqueras`,
+      `${label} · #${folio} · Mi Negocio`,
       html,
       `${label}\n${summary}\n${customerMailLinksText(orderUrl)}`,
       customerCopyBcc(input.customerEmail)
@@ -102,7 +102,7 @@ export async function sendDoorDecisionEmails(input: {
     const text = `Aprobamos tu reporte: el pedido no estaba en la puerta. El reembolso de $${input.amount} queda en proceso.`;
     await send(
       input.customerEmail,
-      `Reembolso aprobado · #${folio} · Las Vaqueras`,
+      `Reembolso aprobado · #${folio} · Mi Negocio`,
       mailDocument({
         eyebrow: 'Reembolso',
         title: `Reembolso aprobado · #${folio}`,

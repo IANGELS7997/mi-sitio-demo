@@ -3,26 +3,26 @@ export const RESTAURANT_TZ = 'America/Chihuahua';
 export const RESTAURANT_UTC_OFFSET = '-06:00';
 
 export const RESTAURANT_INFO = {
-  name: 'Las Vaqueras',
-  address: 'Rio de Janeiro 903, Panamericana, 31210, Chihuahua, Chih. Mexico',
-  pickupStreet: 'Rio de Janeiro 903, Panamericana',
-  phone: '+52 614 413 6539',
-  email: 'servicio@lasvaqueras.com.mx',
-  // Google Maps place pin for Vaqueras (28.657575, -106.108617)
+  name: 'Mi Negocio',
+  address: 'Calle Principal 123, Colonia Centro, 00000, Ciudad Demo, México',
+  pickupStreet: 'Calle Principal 123, Colonia Centro',
+  phone: '+52 55 0000 0000',
+  email: 'contacto@minegocio.ejemplo',
+  // Ubicación genérica de ejemplo
   pickupLat: 28.657575,
   pickupLng: -106.108617,
-  city: 'Chihuahua',
-  state: 'Chihuahua',
-  zipCode: '31210',
+  city: 'Ciudad Demo',
+  state: 'Estado Demo',
+  zipCode: '00000',
   country: 'MX',
   hours: [
-    { day: 'Lunes', hours: '12:15pm - 9:15pm' },
-    { day: 'Martes', hours: '12:15pm - 9:15pm' },
-    { day: 'Miércoles', hours: '12:15pm - 9:15pm' },
-    { day: 'Jueves', hours: '12:15pm - 9:15pm' },
-    { day: 'Viernes', hours: '12:15pm - 9:15pm' },
-    { day: 'Sábado', hours: '12:15pm - 9:15pm' },
-    { day: 'Domingo', hours: '12:15pm - 9:15pm' },
+    { day: 'Lunes', hours: '9:00am - 9:00pm' },
+    { day: 'Martes', hours: '9:00am - 9:00pm' },
+    { day: 'Miércoles', hours: '9:00am - 9:00pm' },
+    { day: 'Jueves', hours: '9:00am - 9:00pm' },
+    { day: 'Viernes', hours: '9:00am - 9:00pm' },
+    { day: 'Sábado', hours: '9:00am - 9:00pm' },
+    { day: 'Domingo', hours: '9:00am - 9:00pm' },
   ],
 };
 
@@ -35,13 +35,13 @@ interface DaySchedule {
 }
 
 const SCHEDULE: Record<number, DaySchedule> = {
-  1: { openHour: 12, openMinute: 15, closeHour: 21, closeMinute: 15, crossesMidnight: false },
-  2: { openHour: 12, openMinute: 15, closeHour: 21, closeMinute: 15, crossesMidnight: false },
-  3: { openHour: 12, openMinute: 15, closeHour: 21, closeMinute: 15, crossesMidnight: false },
-  4: { openHour: 12, openMinute: 15, closeHour: 21, closeMinute: 15, crossesMidnight: false },
-  5: { openHour: 12, openMinute: 15, closeHour: 21, closeMinute: 15, crossesMidnight: false },
-  6: { openHour: 12, openMinute: 15, closeHour: 21, closeMinute: 15, crossesMidnight: false },
-  0: { openHour: 12, openMinute: 15, closeHour: 21, closeMinute: 15, crossesMidnight: false },
+  1: { openHour: 9, openMinute: 0, closeHour: 21, closeMinute: 0, crossesMidnight: false },
+  2: { openHour: 9, openMinute: 0, closeHour: 21, closeMinute: 0, crossesMidnight: false },
+  3: { openHour: 9, openMinute: 0, closeHour: 21, closeMinute: 0, crossesMidnight: false },
+  4: { openHour: 9, openMinute: 0, closeHour: 21, closeMinute: 0, crossesMidnight: false },
+  5: { openHour: 9, openMinute: 0, closeHour: 21, closeMinute: 0, crossesMidnight: false },
+  6: { openHour: 9, openMinute: 0, closeHour: 21, closeMinute: 0, crossesMidnight: false },
+  0: { openHour: 9, openMinute: 0, closeHour: 21, closeMinute: 0, crossesMidnight: false },
 };
 
 export type RestaurantWallClock = {

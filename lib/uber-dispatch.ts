@@ -1,4 +1,4 @@
-import type { CartItem } from '@/types';
+﻿import type { CartItem } from '@/types';
 import { SERVICE_MAX_M } from '@/lib/iangel-constants';
 import { metersFromStore } from '@/lib/iangel-geo';
 import { createDelivery, createDeliveryQuote, isUberQuoteConfigured } from '@/lib/uber-direct';
@@ -17,7 +17,7 @@ function streetFromAddress(address: string) {
 
 function manifestFromItems(items: CartItem[]) {
   if (!items.length) {
-    return [{ name: 'Pedido Las Vaqueras', quantity: 1, size: 'medium' as const }];
+    return [{ name: 'Pedido Mi Negocio', quantity: 1, size: 'medium' as const }];
   }
   return items.map((item) => ({
     name: item.name,

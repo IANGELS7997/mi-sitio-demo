@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -85,7 +85,7 @@ export function PwaInstallHint({
 
   if (installed) {
     if (!autoPrompt) return null;
-    return <p className="text-sm text-muted-foreground">Las Vaqueras ya está en tu inicio.</p>;
+    return <p className="text-sm text-muted-foreground">Mi Negocio ya está en tu inicio.</p>;
   }
 
   return (

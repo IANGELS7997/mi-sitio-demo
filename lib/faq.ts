@@ -1,4 +1,4 @@
-import { BRANCHES, type Branch } from '@/lib/branches';
+﻿import { BRANCHES, type Branch } from '@/lib/branches';
 import { SERVICE_MAX_M } from '@/lib/iangel-constants';
 import { JUMBO_PRODUCT_NAME, foodDiscountPercentLabel } from '@/lib/loyalty';
 import { CATEGORIES } from '@/lib/mock-data';
@@ -71,7 +71,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
         id: 'como-pedir-sucursal',
         question: '¿Cómo hago un pedido?',
         answer:
-          'Entras a lasvaqueras.com.mx, eliges sucursal y luego domicilio o recoger en tienda. El pedido existe cuando el pago queda confirmado. Si la sucursal está cerrada puedes ver el menú, sin agregar ni pagar.',
+          'Entras a minegocio.ejemplo, eliges sucursal y luego domicilio o recoger en tienda. El pedido existe cuando el pago queda confirmado. Si la sucursal está cerrada puedes ver el menú, sin agregar ni pagar.',
       },
       {
         id: 'como-pedir-ubicacion',
@@ -172,7 +172,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
       {
         id: 'mi-pedido-estado',
         question: '¿Dónde veo el estado?',
-        answer: `En el correo «Tu ticket», que sale de Las Vaqueras. El enlace «Ver mi pedido» abre el seguimiento. Los pasos de domicilio son: ${joinSteps(CUSTOMER_STEPS)}. En recoger, cuando está listo verás «${readyToPickup}».`,
+        answer: `En el correo «Tu ticket», que sale de Mi Negocio. El enlace «Ver mi pedido» abre el seguimiento. Los pasos de domicilio son: ${joinSteps(CUSTOMER_STEPS)}. En recoger, cuando está listo verás «${readyToPickup}».`,
       },
       {
         id: 'mi-pedido-perfil',
